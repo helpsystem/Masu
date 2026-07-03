@@ -1,0 +1,22 @@
+{
+  "run": [
+    {
+      "method": "shell.run",
+      "params": {
+        "message": "npm run dev",
+        "on": [
+          {
+            "event": "/Server running on/i",
+            "done": true
+          }
+        ]
+      }
+    },
+    {
+      "method": "local.set",
+      "params": {
+        "url": "http://localhost:3000"
+      }
+    }
+  ]
+}

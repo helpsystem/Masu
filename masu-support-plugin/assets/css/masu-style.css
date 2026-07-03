@@ -1,0 +1,609 @@
+/* 
+ * Stylesheet for Masu Support Network Frontend Widget.
+ * Clean, safe, modern and highly secure styling.
+ */
+
+#masu-support-wrapper {
+	--accent-color: var(--masu-accent, #4c6b5b);
+	--cream-50: #fcfbf7;
+	--stone-50: #faf9f5;
+	--stone-100: #f5f4ef;
+	--stone-200: #e6e4dc;
+	--stone-800: #2b2a27;
+	--stone-950: #141312;
+	
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	direction: rtl;
+	text-align: right;
+	max-width: 900px;
+	margin: 20px auto;
+	position: relative;
+}
+
+/* 🚨 Escape Button */
+.masu-escape-btn {
+	background: #dc2626;
+	color: #fff;
+	border: none;
+	padding: 10px 20px;
+	border-radius: 9999px;
+	font-size: 12.5px;
+	box-shadow: 0 4px 10px rgba(220, 38, 38, 0.35);
+	position: fixed;
+	bottom: 24px;
+	left: 24px;
+	z-index: 99999;
+	transition: all 0.2s ease-in-out;
+}
+.masu-escape-btn:hover {
+	transform: scale(1.05);
+	background: #b91c1c;
+}
+
+/* Cards (Camouflage and Secure Panel) */
+.masu-card {
+	background: #fff;
+	border: 1px solid var(--stone-200);
+	border-radius: 24px;
+	overflow: hidden;
+	transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+	box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+}
+
+/* Decoy blog styling */
+.masu-decoy-hero {
+	background: linear-gradient(135deg, var(--accent-color), #2d453a);
+	padding: 40px 24px;
+	color: #fff;
+	position: relative;
+}
+.masu-decoy-badge {
+	background: rgba(255, 255, 255, 0.15);
+	padding: 4px 10px;
+	border-radius: 6px;
+	font-size: 11px;
+	font-weight: bold;
+}
+.masu-decoy-heading {
+	font-size: 22px;
+	margin: 12px 0 6px 0;
+	font-weight: 800;
+	line-height: 1.4;
+}
+.masu-decoy-meta {
+	font-size: 11px;
+	opacity: 0.8;
+}
+.masu-decoy-body {
+	padding: 24px;
+	color: #444;
+}
+.masu-decoy-intro {
+	font-size: 13px;
+	line-height: 1.7;
+	margin-bottom: 24px;
+}
+.masu-decoy-gallery {
+	display: grid;
+	grid-template-cols: repeat(3, 1fr);
+	gap: 12px;
+	margin-bottom: 24px;
+}
+.masu-decoy-gallery-item {
+	background: var(--stone-50);
+	border: 1px solid var(--stone-100);
+	border-radius: 12px;
+	padding: 12px;
+	text-align: center;
+	font-size: 11.5px;
+}
+.masu-decoy-gallery-icon {
+	font-size: 20px;
+	display: block;
+	margin-bottom: 6px;
+}
+.masu-section-title {
+	font-size: 14.5px;
+	color: var(--stone-800);
+	border-right: 3px solid var(--accent-color);
+	padding-right: 8px;
+	margin: 24px 0 12px 0;
+	font-weight: 700;
+}
+.masu-ingredients-list, .masu-recipe-steps {
+	padding-right: 20px;
+	font-size: 12.5px;
+	line-height: 1.8;
+}
+.masu-ingredients-list li {
+	list-style-type: square;
+	margin-bottom: 6px;
+}
+.masu-recipe-steps li {
+	margin-bottom: 12px;
+}
+.masu-decoy-footer {
+	background: var(--stone-50);
+	padding: 16px 24px;
+	border-top: 1px solid var(--stone-200);
+	font-size: 10.5px;
+	color: #777;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.masu-logo-trigger {
+	background: none;
+	border: none;
+	opacity: 0.3;
+	font-size: 14px;
+	transition: opacity 0.2s;
+}
+.masu-logo-trigger:hover {
+	opacity: 1;
+}
+
+/* ============================================ */
+/* SECURE SUITE LAYOUT */
+/* ============================================ */
+.masu-secure-header {
+	background: var(--stone-950);
+	color: #fff;
+	padding: 20px 24px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.masu-secure-title-area {
+	display: flex;
+	flex-direction: column;
+}
+.masu-secure-title {
+	font-size: 16px;
+	font-weight: 800;
+	margin: 0;
+}
+.masu-secure-badge {
+	font-size: 10px;
+	color: #4ade80;
+	font-weight: bold;
+}
+.masu-lock-btn {
+	background: #374151;
+	border: none;
+	color: #fff;
+	font-size: 11.5px;
+	padding: 6px 12px;
+	border-radius: 8px;
+	font-weight: bold;
+}
+.masu-lock-btn:hover {
+	background: #4b5563;
+}
+
+/* Tabs navigation */
+.masu-secure-tabs {
+	display: flex;
+	background: var(--stone-100);
+	border-bottom: 1px solid var(--stone-200);
+	overflow-x: auto;
+}
+.masu-tab-link {
+	flex: 1;
+	background: none;
+	border: none;
+	padding: 12px 16px;
+	font-size: 12px;
+	font-weight: bold;
+	color: #555;
+	cursor: pointer;
+	border-bottom: 2px solid transparent;
+	transition: all 0.2s;
+	white-space: nowrap;
+}
+.masu-tab-link:hover {
+	background: rgba(0,0,0,0.02);
+}
+.masu-tab-link.active {
+	color: var(--accent-color);
+	border-bottom-color: var(--accent-color);
+	background: #fff;
+}
+
+/* Content */
+.masu-tab-content {
+	display: none;
+	padding: 24px;
+	min-height: 380px;
+}
+.masu-tab-content.active {
+	display: block;
+}
+
+.masu-chat-alert {
+	background: #fef3c7;
+	border-right: 4px solid #f59e0b;
+	padding: 10px 14px;
+	border-radius: 8px;
+	font-size: 11px;
+	color: #78350f;
+	margin-bottom: 16px;
+}
+
+/* Chat Messages */
+.masu-chat-messages {
+	height: 300px;
+	overflow-y: auto;
+	border: 1px solid var(--stone-200);
+	border-radius: 12px;
+	padding: 16px;
+	background: var(--stone-50);
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	margin-bottom: 12px;
+}
+.masu-chat-msg {
+	max-width: 80%;
+	padding: 10px 14px;
+	font-size: 12px;
+	line-height: 1.6;
+}
+.masu-chat-msg.assistant {
+	background: #fff;
+	border: 1px solid var(--stone-200);
+	align-self: flex-start;
+	border-radius: 0 12px 12px 12px;
+	color: #333;
+}
+.masu-chat-msg.user {
+	background: var(--accent-color);
+	color: #fff;
+	align-self: flex-end;
+	border-radius: 12px 0 12px 12px;
+}
+
+.masu-chat-input-area {
+	display: flex;
+	gap: 8px;
+}
+#masu-chat-input {
+	flex: 1;
+	padding: 10px 14px;
+	border: 1px solid var(--stone-200);
+	border-radius: 12px;
+	font-size: 12px;
+}
+.masu-chat-send-btn {
+	background: var(--accent-color);
+	color: #fff;
+	border: none;
+	padding: 10px 18px;
+	border-radius: 12px;
+	font-weight: bold;
+	font-size: 12px;
+}
+
+/* Telegram News Feed */
+.masu-news-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 16px;
+}
+.masu-news-header h3 {
+	font-size: 13.5px;
+	margin: 0;
+	font-weight: 700;
+}
+.masu-refresh-btn {
+	background: #fff;
+	border: 1px solid var(--stone-200);
+	font-size: 11px;
+	padding: 4px 8px;
+	border-radius: 6px;
+}
+.masu-feed-container {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+.masu-feed-post {
+	background: #fff;
+	border: 1px solid var(--stone-200);
+	border-radius: 16px;
+	padding: 16px;
+}
+.masu-post-date {
+	font-size: 10px;
+	color: #999;
+}
+.masu-post-text {
+	font-size: 12.5px;
+	line-height: 1.7;
+	color: #333;
+}
+.masu-post-slider {
+	margin-top: 10px;
+	position: relative;
+	border-radius: 12px;
+	overflow: hidden;
+	aspect-ratio: 16/10;
+}
+.masu-post-img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+/* Diary */
+.masu-diary-grid {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	margin-bottom: 24px;
+}
+.masu-field {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+.masu-field label {
+	font-size: 12px;
+	font-weight: bold;
+}
+.masu-select, .masu-textarea {
+	padding: 8px 12px;
+	border: 1px solid var(--stone-200);
+	border-radius: 8px;
+	font-size: 12px;
+}
+.masu-textarea {
+	height: 80px;
+}
+.masu-diary-submit {
+	background: var(--accent-color);
+	color: #fff;
+	border: none;
+	padding: 10px;
+	border-radius: 8px;
+	font-weight: bold;
+	font-size: 12px;
+}
+.masu-diary-list {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+.masu-diary-item {
+	background: var(--stone-50);
+	border: 1px solid var(--stone-100);
+	border-radius: 10px;
+	padding: 12px;
+}
+
+/* Evidence Gallery */
+.masu-safe-upload {
+	background: var(--stone-100);
+	border: 2px dashed var(--stone-200);
+	border-radius: 12px;
+	padding: 30px;
+	text-align: center;
+	margin-bottom: 20px;
+}
+.masu-vault-grid {
+	display: grid;
+	grid-template-cols: repeat(3, 1fr);
+	gap: 12px;
+}
+.masu-vault-item {
+	position: relative;
+	border-radius: 10px;
+	overflow: hidden;
+	aspect-ratio: 1;
+	border: 1px solid var(--stone-200);
+}
+.masu-vault-img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+.masu-vault-delete {
+	position: absolute;
+	top: 4px;
+	left: 4px;
+	background: rgba(220,38,38,0.85);
+	color: #fff;
+	border: none;
+	width: 20px;
+	height: 20px;
+	border-radius: 4px;
+	font-size: 10px;
+}
+
+/* Call Simulator Overlay */
+.masu-call-screen {
+	position: fixed;
+	inset: 0;
+	background: #000;
+	color: #fff;
+	z-index: 999999;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	padding: 80px 40px;
+	direction: ltr;
+	text-align: center;
+}
+.masu-call-avatar {
+	font-size: 80px;
+	margin-bottom: 12px;
+}
+.masu-call-name {
+	font-size: 24px;
+	font-weight: bold;
+}
+.masu-call-sub {
+	font-size: 14px;
+	color: #888;
+}
+.masu-call-actions {
+	display: flex;
+	justify-content: space-around;
+	width: 100%;
+}
+.masu-call-btn {
+	border: none;
+	width: 70px;
+	height: 70px;
+	border-radius: 50%;
+	color: #fff;
+	font-size: 12px;
+	font-weight: bold;
+}
+.masu-call-btn.decline {
+	background: #ef4444;
+}
+.masu-call-btn.accept {
+	background: #22c55e;
+}
+
+/* Access PIN Modal */
+.masu-modal {
+	position: fixed;
+	inset: 0;
+	background: rgba(0,0,0,0.5);
+	z-index: 999998;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.masu-modal-content {
+	background: #fff;
+	border-radius: 16px;
+	padding: 24px;
+	max-width: 350px;
+	width: 90%;
+	text-align: center;
+}
+.masu-pin-field {
+	letter-spacing: 12px;
+	font-size: 20px;
+	text-align: center;
+	width: 120px;
+	padding: 6px;
+	border: 1px solid var(--stone-200);
+	border-radius: 6px;
+	margin: 16px 0;
+}
+.masu-modal-buttons {
+	display: flex;
+	gap: 12px;
+}
+.masu-btn-primary {
+	flex: 1;
+	background: var(--accent-color);
+	color: #fff;
+	border: none;
+	padding: 8px;
+	border-radius: 6px;
+}
+.masu-btn-secondary {
+	flex: 1;
+	background: #e2e8f0;
+	color: #334155;
+	border: none;
+	padding: 8px;
+	border-radius: 6px;
+}
+
+/* ============================================ */
+/* FLOATING BUBBLE & PORTAL MODAL STYLE */
+/* ============================================ */
+.masu-floating-bubble {
+	position: fixed;
+	bottom: 24px;
+	left: 24px;
+	z-index: 99999;
+	background: var(--masu-accent, #4c6b5b);
+	color: #fff;
+	padding: 12px 20px;
+	border-radius: 50px;
+	box-shadow: 0 8px 24px rgba(76, 107, 91, 0.3);
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	font-size: 13px;
+	font-weight: bold;
+	border: 2px solid #fff;
+	transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+	direction: rtl;
+}
+.masu-floating-bubble:hover {
+	transform: translateY(-3px) scale(1.02);
+	box-shadow: 0 12px 30px rgba(76, 107, 91, 0.45);
+	opacity: 0.95;
+}
+.masu-bubble-icon {
+	font-size: 16px;
+	display: inline-block;
+}
+
+/* Portal Overlay & Container */
+.masu-portal-overlay {
+	position: fixed;
+	inset: 0;
+	background: rgba(15, 23, 42, 0.6);
+	backdrop-filter: blur(4px);
+	z-index: 999999;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 16px;
+	direction: rtl;
+}
+.masu-portal-modal-container {
+	background: #fff;
+	width: 100%;
+	max-width: 900px;
+	max-height: 90vh;
+	border-radius: 28px;
+	box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+	overflow-y: auto;
+	position: relative;
+	animation: masu-modal-slideup 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+@keyframes masu-modal-slideup {
+	from { transform: translateY(30px); opacity: 0; }
+	to { transform: translateY(0); opacity: 1; }
+}
+.masu-portal-close {
+	position: absolute;
+	top: 20px;
+	left: 20px;
+	background: #f1f5f9;
+	color: #64748b;
+	border: none;
+	width: 32px;
+	height: 32px;
+	border-radius: 50%;
+	font-size: 14px;
+	font-weight: bold;
+	cursor: pointer;
+	z-index: 100;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	transition: all 0.2s;
+}
+.masu-portal-close:hover {
+	background: #e2e8f0;
+	color: #1e293b;
+	transform: scale(1.05);
+}
+.masu-portal-modal-content {
+	padding: 10px;
+}
+

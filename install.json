@@ -1,0 +1,16 @@
+{
+  "run": [
+    {
+      "method": "shell.run",
+      "params": {
+        "message": "npm install"
+      }
+    },
+    {
+      "method": "notify",
+      "params": {
+        "html": "نصب پیش‌نیازها با موفقیت انجام شد. اکنون می‌توانید سرور را روشن کنید."
+      }
+    }
+  ]
+}

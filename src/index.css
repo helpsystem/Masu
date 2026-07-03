@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  
+  /* Serene & Trust-Building Sage Green Palette (Psychology of Safety, Peace, and Renewal) */
+  --color-sage-50: #f4f7f5;
+  --color-sage-100: #e4ece8;
+  --color-sage-200: #c9ded3;
+  --color-sage-300: #a7cab9;
+  --color-sage-500: #5d927a;
+  --color-sage-600: #4a7562;
+  --color-sage-700: #3a5c4d;
+  --color-sage-800: #2b453a;
+  --color-sage-900: #1d2e27;
+  
+  /* Comforting & Welcoming Warm Cream Palette (Psychology of Grounding, Warmth, and Calm) */
+  --color-cream-50: #fdfcf9;
+  --color-cream-100: #FAF7F2;
+  --color-cream-200: #efe8dc;
+  --color-cream-300: #dfd4c0;
+  --color-cream-800: #4a453c;
+  --color-cream-900: #332f28;
+
+  /* Empathetic & Soft Peach-Coral Accent Palette (Psychology of Compassion, Friendship, and Hope) */
+  --color-peach-50: #fef9f6;
+  --color-peach-100: #fbece3;
+  --color-peach-200: #f7d8c6;
+  --color-peach-500: #e38666;
+  --color-peach-600: #d46f4b;
+  --color-peach-700: #b55533;
+  --color-peach-800: #8c3f24;
+}
+
